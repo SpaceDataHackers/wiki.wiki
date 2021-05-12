@@ -4,15 +4,47 @@
 
 Data Science Classes
 
-[Intro to Data Analysis - Udacity](https://www.udacity.com/course/intro-to-data-analysis--ud170) - Free
-
-[Data Science Fundamentals - University of California Irvine](https://www.coursera.org/specializations/data-science-fundamentals) - Week 1 is Free
-
-[Every Data Science Class analyzed & ranked using Data Science!](https://www.freecodecamp.org/news/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e/)
+* [Intro to Data Analysis - Udacity](https://www.udacity.com/course/intro-to-data-analysis--ud170) - Free
+* [Data Science Fundamentals - University of California Irvine](https://www.coursera.org/specializations/data-science-fundamentals) - Week 1 is Free
+* Python for applied data science ai [coursera](https://www.coursera.org/learn/python-for-applied-data-science-ai)
+* [Every Data Science Class analyzed & ranked using Data Science!](https://www.freecodecamp.org/news/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e/)
 
 ## Popular Datasets
+<details>
+  <summary>Click to expand!</summary>
 
-[JMARS](https://jmars.asu.edu/getting-started) - a geospatial information system (GIS) developed by ASU's Mars Space Flight Facility to provide mission planning and data-analysis tools to NASA's orbiters, instrument team members, students of all ages, and the general public.
+* ASU.edu
+  * [JMARS](https://jmars.asu.edu/getting-started) - a geospatial information system (GIS) developed by ASU's Mars Space Flight Facility to provide mission planning and data-analysis tools to NASA's orbiters, instrument team members, students of all ages, and the general public.
+    * jmars tutorials [youtube](https://www.youtube.com/channel/UCSvTIf5BhOpKPr9w1omMT5Q)
+* NASA
+  * [data visualizations](https://nasa.github.io/data-nasa-gov-frontpage/data_visualizations.html)
+  * [open data portal](https://data.nasa.gov/browse)
+  * [near earth observations (neo) ](https://neo.sci.gsfc.nasa.gov/dataset_index.php)
+  * [by subject](https://www.nasa.gov/open/data.html)
+  * [Giovanni](https://giovanni.gsfc.nasa.gov/giovanni/) - visualize selected geophysical parameters
+  * [GES DISC](https://disc.gsfc.nasa.gov/datasets#!) - Atmospheric Composition, Water & Energy Cycles  and Climate Variability
+  * [earth observation data](https://earthdata.nasa.gov/earth-observation-data)
+  * [life sciences data archive](https://lsda.jsc.nasa.gov/Dataset)
+  * [open API](https://api.nasa.gov/)
+  * [prognostic data repository](https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/)
+  * [globe protocol bundles](https://mynasadata.larc.nasa.gov/globe-connections/globe-protocol-bundles-related-esde-datasets)
+  * [gistemp](https://data.giss.nasa.gov/gistemp/)
+  * [physical oceanography distributed active archive center (podaac)](https://podaac.jpl.nasa.gov/datasetlist)
+
+* Columbia.edu categorizer
+  * [climate data library](https://iridl.ldeo.columbia.edu/)
+  * [list of NASA datasets](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/)
+    * [sub list](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/overview.html)
+</details>
+
+## Code
+* NASA
+  * [open source projects](https://code.nasa.gov/)
+  * [github](https://github.com/nasa)
+
+
+
+
 
 
 ## Tools for Working with Data
@@ -30,4 +62,8 @@ Data Science Classes
 [11 Tips for Working with Large Datasets](https://www.nature.com/articles/d41586-020-00062-z)
 
 ## Project Ideas / Jumpstart Ideas
+
+* [NASA SpaceApps Challenge](https://www.spaceappschallenge.org/) awards archives
+  * [2014](https://2014.spaceappschallenge.org/awards/), [2015](https://2015.spaceappschallenge.org/awards/), [2016](https://2016.spaceappschallenge.org/awards), [2017](https://2017.spaceappschallenge.org/awards/), [2018](https://2018.spaceappschallenge.org/awards/), [2019](https://2019.spaceappschallenge.org/awards/), [2020](https://2020.spaceappschallenge.org/awards/)
+
 
