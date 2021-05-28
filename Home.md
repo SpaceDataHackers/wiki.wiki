@@ -69,9 +69,10 @@ Data Science Classes
 ## Community
 
 * [Meetup](https://www.meetup.com/space-data-hackers/)
+* Slack [join](https://bit.ly/join-space-data-hackers)
+* YouTube [channel](https://www.youtube.com/channel/UC_CGgS5VJwsI8M06Idfzqug)
 * Facebook [group](https://www.facebook.com/groups/spacedatahackers), [page](https://www.facebook.com/spacedatahackers)
 * [Twitter](https://twitter.com/spacedatahacker)
 * [website](https://spacedatahackers.com)
-* Slack [join](https://bit.ly/join-space-data-hackers)
 
 
