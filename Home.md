@@ -73,6 +73,7 @@ Data Science Classes
 * YouTube [channel](https://www.youtube.com/channel/UC_CGgS5VJwsI8M06Idfzqug)
 * Facebook [group](https://www.facebook.com/groups/spacedatahackers), [page](https://www.facebook.com/spacedatahackers)
 * [Twitter](https://twitter.com/spacedatahacker)
-* [website](https://spacedatahackers.com)
+* [spacedatahackers.com](https://spacedatahackers.com)
+* [spaceappsseattle.org](https://spaceappsseattle.org/)
 
 
