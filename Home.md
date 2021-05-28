@@ -66,4 +66,12 @@ Data Science Classes
 * [NASA SpaceApps Challenge](https://www.spaceappschallenge.org/) awards archives
   * [2014](https://2014.spaceappschallenge.org/awards/), [2015](https://2015.spaceappschallenge.org/awards/), [2016](https://2016.spaceappschallenge.org/awards), [2017](https://2017.spaceappschallenge.org/awards/), [2018](https://2018.spaceappschallenge.org/awards/), [2019](https://2019.spaceappschallenge.org/awards/), [2020](https://2020.spaceappschallenge.org/awards/)
 
+## Community
+
+* [Meetup](https://www.meetup.com/space-data-hackers/)
+* Facebook [group](https://www.facebook.com/groups/spacedatahackers), [page](https://www.facebook.com/spacedatahackers)
+* [Twitter](https://twitter.com/spacedatahacker)
+* [website](https://spacedatahackers.com)
+* Slack [join](https://bit.ly/join-space-data-hackers)
+
 
