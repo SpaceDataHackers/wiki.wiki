@@ -39,6 +39,7 @@ Data Science Classes
 * Other
   * [space-track.org](https://www.space-track.org/auth/login) space situational awareness service
   * [globe](http://globe.umbc.edu/) understand local change at global scales
+  * [FUEGO](https://fuego.ssl.berkeley.edu/carl-pennypacker/) Fire Urgency Estimator in Geosynchronous Orbit
 </details>
 
 ## Code
