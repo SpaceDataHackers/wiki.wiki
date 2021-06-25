@@ -35,6 +35,9 @@ Data Science Classes
   * [climate data library](https://iridl.ldeo.columbia.edu/)
   * [list of NASA datasets](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/)
     * [sub list](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/overview.html)
+
+* Other
+  * [space-track.org](https://www.space-track.org/auth/login) space situational awareness service
 </details>
 
 ## Code
