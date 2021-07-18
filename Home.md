@@ -47,10 +47,8 @@ Data Science Classes
   * [open source projects](https://code.nasa.gov/)
   * [github](https://github.com/nasa)
 
-
-
-
-
+## Curated lists
+  * [awesome-space](https://github.com/orbitalindex/awesome-space) Space-related code, APIs, data, and other resources.
 
 ## Tools for Working with Data
 
@@ -70,7 +68,11 @@ Data Science Classes
 
 * [NASA SpaceApps Challenge](https://www.spaceappschallenge.org/) awards archives
   * [2014](https://2014.spaceappschallenge.org/awards/), [2015](https://2015.spaceappschallenge.org/awards/), [2016](https://2016.spaceappschallenge.org/awards), [2017](https://2017.spaceappschallenge.org/awards/), [2018](https://2018.spaceappschallenge.org/awards/), [2019](https://2019.spaceappschallenge.org/awards/), [2020](https://2020.spaceappschallenge.org/awards/)
+
 * NASA-IMPACT [phenomena-detection-challenge-resource](https://github.com/NASA-IMPACT/space-apps#phenomena-detection-challenge-resources)
+
+* [OpenSatKit](https://github.com/OpenSatKit/OpenSatKit) - A core Flight System (cFS) Platform for Aerospace and STEM Education
+
 
 ## Community
 
