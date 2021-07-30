@@ -30,6 +30,10 @@ Data Science Classes
   * [globe protocol bundles](https://mynasadata.larc.nasa.gov/globe-connections/globe-protocol-bundles-related-esde-datasets)
   * [gistemp](https://data.giss.nasa.gov/gistemp/)
   * [physical oceanography distributed active archive center (podaac)](https://podaac.jpl.nasa.gov/datasetlist)
+  * [Landsat](https://landsat.gsfc.nasa.gov/data) Science data
+    * [handbooks](https://www.usgs.gov/core-science-systems/nli/landsat/files) and guides
+      * [ls-8](https://prd-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/LSDS-1574_L8_Data_Users_Handbook-v5.0.pdf) handbook
+      * [get-landsat-data-earth-explorer](https://www.earthdatascience.org/courses/use-data-open-source-python/multispectral-remote-sensing/landsat-in-Python/get-landsat-data-earth-explorer/) tutorial
 
 * Columbia.edu categorizer
   * [climate data library](https://iridl.ldeo.columbia.edu/)
