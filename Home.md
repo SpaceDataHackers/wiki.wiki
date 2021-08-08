@@ -34,6 +34,7 @@ Data Science Classes
     * [handbooks](https://www.usgs.gov/core-science-systems/nli/landsat/files) and guides
       * [ls-8](https://prd-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/LSDS-1574_L8_Data_Users_Handbook-v5.0.pdf) handbook
       * [get-landsat-data-earth-explorer](https://www.earthdatascience.org/courses/use-data-open-source-python/multispectral-remote-sensing/landsat-in-Python/get-landsat-data-earth-explorer/) tutorial
+  * satellite situation center [scc](https://sscweb.gsfc.nasa.gov/)
 
 * Columbia.edu categorizer
   * [climate data library](https://iridl.ldeo.columbia.edu/)
