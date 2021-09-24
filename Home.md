@@ -40,11 +40,20 @@ Data Science Classes
   * [climate data library](https://iridl.ldeo.columbia.edu/)
   * [list of NASA datasets](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/)
     * [sub list](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/overview.html)
+  * [SEDAC](https://sedac.ciesin.columbia.edu/) socioeconomic data and applications center
 
 * Other
   * [space-track.org](https://www.space-track.org/auth/login) space situational awareness service
   * [globe](http://globe.umbc.edu/) understand local change at global scales
   * [FUEGO](https://fuego.ssl.berkeley.edu/carl-pennypacker/) Fire Urgency Estimator in Geosynchronous Orbit
+  * [openplanetary.org](https://www.openplanetary.org/opm/basemaps) basemaps of moon and mars
+  * [earthengine](https://earthengine.google.com/) Google multi-petabyte catalog of satellite imagery and geospatial datasets with planetary-scale analysis capabilities
+    * [api](https://developers.google.com/earth-engine/#api)
+    * [guides](https://developers.google.com/earth-engine/guides) for javascript and python
+  * [soilgrids.org](https://soilgrids.org/) digital soil mapping based on a global compilation of soil profile data ([WoSIS](https://www.isric.org/explore/wosis/faq-wosis))
+  * [earthenv.org](https://www.earthenv.org/) standardized, 1km resolution layers for monitoring and modeling biodiversity
+  * [urban-tep.eu](https://urban-tep.eu) providing data, methods and infrastructure to help in creating sustainable urban environments
+
 </details>
 
 ## Code
@@ -58,17 +67,24 @@ Data Science Classes
 
 ## Tools for Working with Data
 
-[Python and Jupyter with Visual Studio Code](https://code.visualstudio.com/docs/python/jupyter-support)
+* [Python and Jupyter with Visual Studio Code](https://code.visualstudio.com/docs/python/jupyter-support)
 
 
 ## Visualization Tools
 
-[Tableau](https://www.tableau.com/)
-
+* [Tableau](https://www.tableau.com/)
+* [Google Earth](https://www.google.com/earth/versions/)
+* [qgis.org](https://qgis.org/en/site/) Create, edit, visualize, analyze and publish geospatial information 
+  * [Github](https://github.com/qgis/QGIS)
+  * [YouTube](https://www.youtube.com/channel/UC_krbmYkm1fRPwqegf_DYlw)
+  * [Wikipedia](https://en.wikipedia.org/wiki/QGIS)
 
 ## Best Practices / Tips
 
-[11 Tips for Working with Large Datasets](https://www.nature.com/articles/d41586-020-00062-z)
+* [11 Tips for Working with Large Datasets](https://www.nature.com/articles/d41586-020-00062-z)
+* to find relevant white papers
+  * [researchgate](https://www.researchgate.net/) 
+  * [google scholar](https://scholar.google.com/)
 
 ## Project Ideas / Jumpstart Ideas
 
