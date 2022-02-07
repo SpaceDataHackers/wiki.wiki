@@ -57,9 +57,17 @@ Data Science Classes
 </details>
 
 ## Code
+
 * NASA
   * [open source projects](https://code.nasa.gov/)
   * [github](https://github.com/nasa)
+
+## Data Formats
+  * HDF5 [docs](https://portal.hdfgroup.org/display/HDF5/HDF5)
+    * python [H5PY](http://www.h5py.org/), [:octocat:](https://github.com/h5py/h5py), [docs](https://docs.h5py.org/en/stable/)
+    * HDF [Group](https://www.hdfgroup.org/about-us/)
+    * [Chapter 11.05](https://pythonnumericalmethods.berkeley.edu/notebooks/chapter11.05-HDF5-Files.html) Python Programming and Numerical Methods - A Guide for Engineers and Scientists
+    * [Tutorial](https://www.geeksforgeeks.org/hdf5-files-in-python/)
 
 ## Curated lists
   * [awesome-space](https://github.com/orbitalindex/awesome-space) Space-related code, APIs, data, and other resources.
