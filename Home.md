@@ -50,6 +50,8 @@ Data Science Classes
   * [earthengine](https://earthengine.google.com/) Google multi-petabyte catalog of satellite imagery and geospatial datasets with planetary-scale analysis capabilities
     * [api](https://developers.google.com/earth-engine/#api)
     * [guides](https://developers.google.com/earth-engine/guides) for javascript and python
+    * tutorials
+      * NASA Climate Data in GEE - Python API [🔗](https://youtu.be/qs5aJdKPfLk)
   * [soilgrids.org](https://soilgrids.org/) digital soil mapping based on a global compilation of soil profile data ([WoSIS](https://www.isric.org/explore/wosis/faq-wosis))
   * [earthenv.org](https://www.earthenv.org/) standardized, 1km resolution layers for monitoring and modeling biodiversity
   * [urban-tep.eu](https://urban-tep.eu) providing data, methods and infrastructure to help in creating sustainable urban environments
