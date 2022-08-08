@@ -42,6 +42,9 @@ Data Science Classes
     * [sub list](https://iridl.ldeo.columbia.edu/SOURCES/.NASA/overview.html)
   * [SEDAC](https://sedac.ciesin.columbia.edu/) socioeconomic data and applications center
 
+* Kaggle
+  * [space datasets](https://github.com/SpaceDataHackers/wiki/wiki) Space Datasets on Kaggle
+
 * Other
   * [space-track.org](https://www.space-track.org/auth/login) space situational awareness service
   * [globe](http://globe.umbc.edu/) understand local change at global scales
