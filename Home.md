@@ -43,7 +43,7 @@ Data Science Classes
   * [SEDAC](https://sedac.ciesin.columbia.edu/) socioeconomic data and applications center
 
 * Kaggle
-  * [space datasets](https://github.com/SpaceDataHackers/wiki/wiki) Space Datasets on Kaggle
+  * [space datasets](https://www.kaggle.com/datasets?search=space) on Kaggle
 
 * Other
   * [space-track.org](https://www.space-track.org/auth/login) space situational awareness service
