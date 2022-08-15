@@ -1,4 +1,4 @@
-* NASA
+##  NASA
   * Search for glossaries [:link:](https://nasasearch.nasa.gov/search?utf8=%E2%9C%93&affiliate=nasa&sort_by=&query=glossary)
   * Earth Observatory [:link:](https://earthobservatory.nasa.gov/glossary/all)
   * APOD [:link:](https://apod.nasa.gov/apod/lib/glossary.html)
@@ -9,7 +9,7 @@
   * history Apollo [:link:](https://history.nasa.gov/alsj/apollo.glossary.html)
   * acronyms [:link:](https://nasaacronyms.com/) [:octocat:](https://github.com/nasa/NASA-Acronyms)
 
-* Other
+##  Other
   * The Physics of the Universe [:link:](https://www.physicsoftheuniverse.com/glossary.html)
   * planetfacts space-terms [:link:](https://planetfacts.org/space-terms/)
   * timeanddate.com Astronomical [:link:](https://www.timeanddate.com/astronomy/explanation-terms.html)
