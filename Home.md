@@ -111,6 +111,8 @@ Data Science Classes
 
 * [OpenSatKit](https://github.com/OpenSatKit/OpenSatKit) - A core Flight System (cFS) Platform for Aerospace and STEM Education
 
+* [NASADatanauts](https://github.com/NASADatanauts) is an open innovation initiative
+
 
 ## Community
 
