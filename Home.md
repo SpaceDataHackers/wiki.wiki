@@ -44,6 +44,7 @@ Data Science Classes
 
 * Kaggle
   * [space datasets](https://www.kaggle.com/datasets?search=space) on Kaggle
+  * [NASA datasets](https://www.kaggle.com/datasets?search=NASA&sort=updated) on Kaggle
 
 * Other
   * [space-track.org](https://www.space-track.org/auth/login) space situational awareness service
