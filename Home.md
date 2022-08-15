@@ -91,6 +91,7 @@ Data Science Classes
   * [Github](https://github.com/qgis/QGIS)
   * [YouTube](https://www.youtube.com/channel/UC_krbmYkm1fRPwqegf_DYlw)
   * [Wikipedia](https://en.wikipedia.org/wiki/QGIS)
+* [observablehq.com](https://observablehq.com/search?query=nasa&onlyOwner=false)
 
 ## Best Practices / Tips
 
