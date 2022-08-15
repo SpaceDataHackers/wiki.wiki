@@ -7,6 +7,7 @@
   * Space Educators Handbook [:link:](https://er.jsc.nasa.gov/seh/menu.html)
   * history SP-362 [:link:](https://history.nasa.gov/SP-362/glossary.htm)
   * history Apollo [:link:](https://history.nasa.gov/alsj/apollo.glossary.html)
+  * acronyms [:link:](https://nasaacronyms.com/) [:octocat:](https://github.com/nasa/NASA-Acronyms)
 
 * Other
   * The Physics of the Universe [:link:](https://www.physicsoftheuniverse.com/glossary.html)
