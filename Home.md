@@ -70,11 +70,35 @@ Data Science Classes
   * [github](https://github.com/nasa)
 
 ## Data Formats
+
+<details>
+  <summary>Click to expand!</summary>
+
   * HDF5 [docs](https://portal.hdfgroup.org/display/HDF5/HDF5)
     * python [H5PY](http://www.h5py.org/), [:octocat:](https://github.com/h5py/h5py), [docs](https://docs.h5py.org/en/stable/)
     * HDF [Group](https://www.hdfgroup.org/about-us/)
     * [Chapter 11.05](https://pythonnumericalmethods.berkeley.edu/notebooks/chapter11.05-HDF5-Files.html) Python Programming and Numerical Methods - A Guide for Engineers and Scientists
     * [Tutorial](https://www.geeksforgeeks.org/hdf5-files-in-python/)
+
+
+   * netCDF [docs](https://docs.unidata.ucar.edu/nug/current/)
+     * [unidata](https://www.unidata.ucar.edu/software/netcdf/) maintainer
+       * netcdf4-python [:octocat:](https://github.com/Unidata/netcdf4-python), [pypi](https://pypi.org/project/netCDF4/)
+         * [quickstart](https://www.unidata.ucar.edu/software/netcdf/workshops/most-recent/netcdf_python/netcdf4python.pdf)
+     * [VAPOR](https://www.vapor.ucar.edu/) Visualization and Analysis Platform, [:octocat:](https://github.com/ncar/vapor)
+       * [docs](https://vapor.readthedocs.io/en/readthedocs/index.html), [pdf](https://vapor.readthedocs.io/_/downloads/en/readthedocs/pdf/)
+       * YouTube [channel](https://www.youtube.com/channel/UCpf-d1GDO1sotzjJ2t_QkDw)
+     * [stackoverflow](https://stackoverflow.com/questions/tagged/netcdf)
+     * [wikipedia](https://en.wikipedia.org/wiki/NetCDF)
+
+   * CDF [docs](https://cdf.gsfc.nasa.gov/html/cdf_docs.html), [home](https://cdf.gsfc.nasa.gov/), Common Data Format
+     * What are the differences between CDF and netCDF, and CDF and HDF? [faq](https://cdf.gsfc.nasa.gov/html/faq.html)
+     * [SPEDAS](https://spedas.org/blog/) Space Physics Environment Data Analysis Software
+       * [pyspedas](https://pypi.org/project/pyspedas/) python implementation, [docs](https://pyspedas.readthedocs.io)
+     * [wikipedia](https://en.wikipedia.org/wiki/Common_Data_Format)
+
+</details>
+
 
 ## Curated lists
   * [awesome-space](https://github.com/orbitalindex/awesome-space) Space-related code, APIs, data, and other resources.
